@@ -1,0 +1,6 @@
+{
+  "name": "Brother HTML",
+  "description": "AI-powered website to single HTML file converter, bundler, and live preview studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Brother HTML</string>
+    <string name="app_tagline">Website Converter</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_preview">Preview</string>
+    <string name="nav_output">Output</string>
+    <string name="nav_source">Source</string>
+    <string name="action_upload_files">Upload Files</string>
+    <string name="action_upload_zip">Upload ZIP</string>
+    <string name="action_load_sample">Load Sample</string>
+    <string name="action_clear_all">Clear All</string>
+    <string name="action_convert">Convert to Single HTML</string>
+    <string name="action_ai_analyze">AI Analyze</string>
+    <string name="action_download_html">Download Single HTML</string>
+    <string name="action_copy_html">Copy HTML Code</string>
+    <string name="action_view_source">View Source Code</string>
+    <string name="action_live_preview">Live Preview</string>
+    <string name="action_convert_again">Convert Again</string>
+    <string name="action_clear_project">Clear Project</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_open_menu">Open navigation sidebar</string>
+    <string name="action_close">Close</string>
+    <string name="action_remove_file">Remove file</string>
+    <string name="preview_desktop">Desktop</string>
+    <string name="preview_tablet">Tablet</string>
+    <string name="preview_mobile">Mobile</string>
+    <string name="empty_preview_title">No output yet</string>
+    <string name="empty_preview_body">Upload website files or load the sample project, then tap Convert to preview your standalone HTML.</string>
+    <string name="empty_output_title">Ready to bundle</string>
+    <string name="empty_output_body">Convert your project to inspect bundle size, embedded assets, warnings, and export the single HTML file.</string>
+    <string name="cd_app_logo">Brother HTML logo</string>
+    <string name="cd_upload_icon">Upload files</string>
+    <string name="cd_zip_icon">Upload ZIP archive</string>
+    <string name="cd_ai_icon">AI analyzer spark</string>
+</resources>
